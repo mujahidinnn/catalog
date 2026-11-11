@@ -51,6 +51,23 @@ export default [
     url: "https://sopi.mujahidin.my.id",
   },
   {
+    slug: "findesk",
+    color: "#1b2550",
+    name: "FinDesk",
+    category: "Finance & accounting",
+    tagline: "Clean books, numbers you can defend.",
+    summary:
+      "Finance and accounting for growing companies. The general ledger, receivables, payables, cash and bank, tax, fixed assets and budgets live in one system, so the financial statements always come from the same books.",
+    features: [
+      "General ledger and journals with an approval flow",
+      "Invoices, credit notes, supplier bills and payments",
+      "Cash and bank with reconciliation, plus Indonesian tax",
+      "Fixed assets, budgets and financial statements",
+    ],
+    stack: ["Vue 3", "Pinia", "TanStack Query", "Reka UI", "Tailwind CSS", "Supabase"],
+    url: "https://findesk.mujahidin.my.id",
+  },
+  {
     slug: "mojepict",
     color: "#6a4cf5",
     name: "Mojepict",
@@ -110,6 +127,13 @@ export const upcoming = [
     summary:
       "Chat with your PDFs and notes. Answers come only from the documents, stream token by token and cite the exact chunk they used.",
     stack: ["Next.js", "pgvector", "Claude", "GPT"],
+  },
+  {
+    name: "Laci",
+    category: "Bookkeeping for micro business",
+    summary:
+      "A bookkeeping PWA for one-outlet shops. Log sales from a receipt photo, a voice note or free text, and AI drafts the entry for you to confirm. Every night you see the real profit, the cash drawer difference and who still owes you.",
+    stack: ["React 19", "TypeScript", "Supabase", "Gemini"],
   },
   {
     name: "CyberVerse Corp",
