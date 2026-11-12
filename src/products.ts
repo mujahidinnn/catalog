@@ -118,6 +118,23 @@ export default [
     stack: ["Astro", "React 19", "Supabase", "PWA"],
     url: "https://ruang-materi.mujahidin.my.id",
   },
+  {
+    slug: "laci",
+    color: "#0f3d2e",
+    name: "Laci",
+    category: "Bookkeeping for micro business",
+    tagline: "Know your real profit every night.",
+    summary:
+      "A bookkeeping PWA for one-outlet shops. Log sales from a receipt photo, a voice note or free text, and AI drafts the entry for you to confirm. Every night you see the real profit, the cash drawer difference and who still owes you.",
+    features: [
+      "Receipt photo, voice or free text, confirmed before saving",
+      "Daily cash drawer count against the recorded balance",
+      "Credit per customer, with a one-tap WhatsApp reminder",
+      "Margin alerts, monthly turnover recap and CSV export",
+    ],
+    stack: ["React 19", "TypeScript", "Supabase", "Gemini", "PWA"],
+    url: "https://laci-simpel.vercel.app",
+  },
 ];
 
 export const upcoming = [
@@ -127,13 +144,6 @@ export const upcoming = [
     summary:
       "Chat with your PDFs and notes. Answers come only from the documents, stream token by token and cite the exact chunk they used.",
     stack: ["Next.js", "pgvector", "Claude", "GPT"],
-  },
-  {
-    name: "Laci",
-    category: "Bookkeeping for micro business",
-    summary:
-      "A bookkeeping PWA for one-outlet shops. Log sales from a receipt photo, a voice note or free text, and AI drafts the entry for you to confirm. Every night you see the real profit, the cash drawer difference and who still owes you.",
-    stack: ["React 19", "TypeScript", "Supabase", "Gemini"],
   },
   {
     name: "CyberVerse Corp",
