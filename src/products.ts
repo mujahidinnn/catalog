@@ -108,15 +108,15 @@ export default [
     category: "Learning platform",
     tagline: "Learn to code, step by step.",
     summary:
-      "Free programming courses in Bahasa Indonesia, built from PowerPoint decks. Every course is split into chapters to read in the browser, with quizzes, code exercises, flashcards and a final exam. No download, no sign-up required.",
+      "Free tech courses in Bahasa Indonesia, from programming and data to networking, IoT and WebGIS. Every course is split into chapters to read or view as slides in the browser, with quizzes, code exercises and a final exam. No download, no sign-up required.",
     features: [
-      "17 courses and 3 roadmaps, from HTML to Node.js and SQL",
+      "90 courses and 13 roadmaps, with 2,900+ slides",
       "Code exercises run and checked in the browser",
-      "Spaced-repetition flashcards and server-graded exams",
+      "Code playground, streaks, notes and server-graded exams",
       "Verifiable certificates, installable PWA with offline mode",
     ],
     stack: ["Astro", "React 19", "Supabase", "PWA"],
-    url: "https://ruang-materi.mujahidin.my.id",
+    url: "https://ruang-materi.my.id",
   },
   {
     slug: "laci",
